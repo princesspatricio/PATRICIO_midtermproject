@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BrainBurst Quiz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+<h1 class="title">🍬 BrainBurst</h1>
+
+<!-- LOGIN -->
+<div id="loginPage" class="page active">
+
+<input id="username" placeholder="Username">
+<input id="password" type="password" placeholder="Password">
+
+<button onclick="login()">Login</button>
+<button onclick="signup()">Sign Up</button>
+
+</div>
+
+<!-- MAIN MENU -->
+<div id="menuPage" class="page">
+
+<h2>Main Menu</h2>
+
+<button onclick="openReview()">📘 Review</button>
+<button onclick="openGameMenu()">🎮 Quiz Game</button>
+<button onclick="showLeaderboard()">🏆 Leaderboard</button>
+<button onclick="logout()">🚪 Logout</button>
+
+</div>
+
+<!-- REVIEW -->
+<div id="reviewPage" class="page">
+
+<h2>Quick Review</h2>
+
+<p>HTML → Structure of web pages</p>
+<p>CSS → Design and layout</p>
+<p>JavaScript → Adds functionality</p>
+
+<button onclick="goMenu()">🏠 Home</button>
+
+</div>
+
+<!-- GAME MENU -->
+<div id="gameMenu" class="page">
+
+<h2>Game Menu</h2>
+
+<button onclick="startQuiz()">New Game</button>
+<button onclick="resumeGame()">Resume</button>
+<button onclick="recentGame()">Recent Game</button>
+<button onclick="goMenu()">🏠 Home</button>
+
+</div>
+
+<!-- QUIZ -->
+<div id="quizPage" class="page">
+
+<div class="quizTop">
+
+<h3 id="progress"></h3>
+<h3 id="timer">⏱ 15</h3>
+
+</div>
+
+<h2 id="question"></h2>
+
+<div id="answers"></div>
+
+<h3 id="scoreText"></h3>
+
+<button onclick="restartQuiz()">Restart</button>
+<button onclick="goMenu()">🏠 Home</button>
+
+</div>
+
+<!-- LEADERBOARD -->
+<div id="leaderboardPage" class="page">
+
+<h2>🏆 Leaderboard</h2>
+
+<ul id="leaderboardList"></ul>
+
+<button onclick="goMenu()">🏠 Home</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
